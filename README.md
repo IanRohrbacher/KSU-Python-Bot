@@ -1,11 +1,12 @@
 # KSU Python Bot
-A Discord bot built with the Nextcord library. The bot responds to messages, adds reactions, and provides simple commands. The bot token is stored in `token.txt` (keep this file private).
+Test Discord bot built with Nextcord by following a HacKSU (Kent State University) lesson.
+The bot responds to messages, adds reactions, and provides simple commands. The bot token is stored in `token.txt` (keep this file private).
 
-> **Note:** This was a test program created from a HacKSU lesson at Kent State University.
 
 ## Structure
 - `index.py`: Main Discord bot script
 - `token.txt`: Discord bot token (not included for security)
+
 
 ## How to Run
 1. Install dependencies:
@@ -18,5 +19,11 @@ A Discord bot built with the Nextcord library. The bot responds to messages, add
    python index.py
    ```
 
-## Licensing
-The code in this project is licensed under MIT license.
+
+---
+> **EXAMPLE / NOT MAINTAINED:** This was a test/lesson project from HacKSU and is not maintained or intended for production use.
+---
+
+
+## License
+The code in this project is licensed under the MIT license.
